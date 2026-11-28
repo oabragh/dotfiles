@@ -18,8 +18,6 @@
   services.fstrim.enable = true;
   programs.fuse.userAllowOther = true;
 
-  # lsmod | grep hp_wmi
-  # boot.kernelModules = [ "hp-wmi" ];
   boot.initrd.kernelModules = [ "i915" ];
 
   environment.systemPackages = with pkgs; [
