@@ -1,7 +1,6 @@
 {
   imports = [
     ./deployments
-    ./nix.nix
     ./ports.nix
     ./ssh.nix
   ];

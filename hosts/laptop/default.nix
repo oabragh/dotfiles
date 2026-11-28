@@ -12,12 +12,11 @@
 
   networking.hostName = "laptop";
 
-  boot.loader.timeout = 0;
-
   services.fwupd.enable = true;
   services.fstrim.enable = true;
   programs.fuse.userAllowOther = true;
 
+  boot.loader.timeout = 0;
   boot.initrd.kernelModules = [ "i915" ];
 
   environment.systemPackages = with pkgs; [
