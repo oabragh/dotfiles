@@ -1,3 +1,5 @@
+{ pkgs, ... }:
+
 {
   environment.etc."brave/policies/managed/config.json".text = builtins.toJSON {
     DnsOverHttpsMode = "off";
@@ -13,4 +15,6 @@
     BraveStatsPingEnabled = 0;
     BraveVPNDisabled = 1;
   };
+
+  environment.systemPackages = [ pkgs.brave ];
 }
