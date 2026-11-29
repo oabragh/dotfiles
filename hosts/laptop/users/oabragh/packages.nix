@@ -10,7 +10,7 @@ args@{
     newsflash # RSS client
     fractal # Matrix
     tuba # Fediverse
-    polari # IRC
+    halloy # IRC
     fragments # Torrent
     shortwave # Radio
 
