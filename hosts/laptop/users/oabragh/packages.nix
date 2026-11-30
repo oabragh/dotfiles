@@ -14,7 +14,6 @@ args@{
     fragments # Torrent
     shortwave # Radio
 
-    (pkgs.callPackage "${self}/packages/quran.nix" { })
     (import "${self}/packages/playground.nix" args)
   ] ++ (import "${self}/packages/scripts" args);
 }

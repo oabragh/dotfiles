@@ -35,9 +35,6 @@ let
     # elixir
     elixir-ls
 
-    # julia
-    julia-bin
-
     # markdown
     marksman
     mdx-language-server

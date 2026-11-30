@@ -8,7 +8,6 @@ let
     gnome-calendar
     gnome-calculator
     gnome-contacts
-    gnome-secrets
     gnome-text-editor
     gnome-weather
     loupe
@@ -19,15 +18,12 @@ let
   gnomeExtra = with pkgs; [
     blanket # Background noises
     celluloid # Video player
-    dialect # Translation
     iotas # Note taking
     hieroglyphic # Find latex/typst symbols by drawing it
     ghostty
     gradia # Screenshot editor
     rnote
     stamp # Email client
-    wike # Wikipedia browser
-
     amberol # Music player
   ];
 
@@ -37,7 +33,6 @@ let
     gsconnect
     removable-drive-menu
     appindicator
-    # TODO: input method panel missing
   ];
 
   icon-theme = pkgs.runCommand "papirus-apps-only" { } ''
