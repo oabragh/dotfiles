@@ -3,6 +3,7 @@
 {
   console = {
     font = "ter-v24n";
+    keyMap = "sv-latin1";
     packages = [ pkgs.terminus_font ];
   };
 
